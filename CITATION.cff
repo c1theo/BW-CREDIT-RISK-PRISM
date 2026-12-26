@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use BW-CREDIT-RISK-PRISM or its Basel-III / FCA credit risk benchmark harness, please cite it as below."
+title: "BW-CREDIT-RISK-PRISM: Basel-III Asymmetric Expected-Loss Optimization, Mondrian Conformal Risk Triage, and FCA Monotonicity and Fairness Governance Across Four Official Credit Default Benchmarks"
+version: "1.0.0"
+date-released: "2026-12-26"
+license: MIT
+url: "https://bespokeworks.ai"
+repository-code: "https://github.com/c1theo/BW-CREDIT-RISK-PRISM"
+authors:
+  - family-names: "Aslam"
+    given-names: "Deen"
+    affiliation: "BespokeWorks AI Ltd, Birmingham, United Kingdom"
+  - family-names: "Coleman"
+    given-names: "Theo"
+    affiliation: "BespokeWorks AI Ltd, Birmingham, United Kingdom"
+keywords:
+  - "credit-risk"
+  - "basel-iii"
+  - "conformal-prediction"
+  - "monotonicity-constraints"
+  - "algorithmic-fairness"
+  - "bankruptcy-prediction"
+  - "tabicl"

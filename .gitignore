@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+colab_credit_driver.py
+data/*.zip
+data/polish_1year.arff
+data/polish_2year.arff
+data/polish_4year.arff
+data/polish_5year.arff
+*.tmp
+*.log

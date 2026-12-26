@@ -1,0 +1,22 @@
+{
+  "uci_credit_card_30k.csv": {
+    "source": "OpenML 42477 / UCI #350 Default of Credit Card Clients (30,000 rows)",
+    "bytes": 2728183,
+    "sha256": "3538801fab8d001260a25a455aa4e3be405b2ea2aeae0225436288e795a36458"
+  },
+  "german_credit_1k.csv": {
+    "source": "OpenML 31 / UCI #144 Statlog German Credit (1,000 rows)",
+    "bytes": 140017,
+    "sha256": "9888fb06e7bf42963f4db2c8fd57666d5426c0a3692d10b51571de49518a105a"
+  },
+  "taiwanese_bankruptcy.csv": {
+    "source": "UCI #572 Taiwanese Bankruptcy Prediction (6,819 rows)",
+    "bytes": 11456101,
+    "sha256": "67bf2e7c75490f7ad3f76bbce57d49cdc25967cdab607527b94f944863fa14d8"
+  },
+  "polish_3year.arff": {
+    "source": "UCI #365 Polish Companies Bankruptcy 3-Year (10,503 rows)",
+    "bytes": 5169674,
+    "sha256": "662617d2f90bfd17223595e50a0ac7007f9ee7915cfb519dee0422b31dd13ebc"
+  }
+}
